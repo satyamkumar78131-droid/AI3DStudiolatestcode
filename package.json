@@ -1,0 +1,1 @@
+{"name":"ai-3d-studio","version":"1.0.0","private":true,"description":"Unlimited free AI 3D model generator with 360 viewer and GLB export","scripts":{"dev":"python3 -m http.server 5173 -d public","android:sync":"npx cap sync android","android:open":"npx cap open android"},"devDependencies":{"@capacitor/cli":"^6.0.0","@capacitor/core":"^6.0.0","@capacitor/android":"^6.0.0"}}
